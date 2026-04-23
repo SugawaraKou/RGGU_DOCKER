@@ -1,0 +1,18 @@
+version: "3"
+
+services:
+
+  web1:
+    build: web1/
+
+    command: python ./main.py
+
+    ports:
+      - 8000:8000
+
+  web2:
+    build: web2/
+
+    command: python ./main.py
+    ports:
+      - 8001:8000
